@@ -1,0 +1,9 @@
+numpy
+pandas
+faker
+streamlit
+plotly
+scikit-learn
+pyarrow
+uvicorn
+requests
